@@ -1,0 +1,270 @@
+/* ==========================================================================
+   UI Components: Hero, Cards, Forms, Buttons, Tags, Stats & Lists
+   ========================================================================== */
+
+/* Hero Banner */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ffe29a, #ffb3c7 52%, #b9a6ff);
+  color: #2a2147;
+  border-radius: 22px;
+  padding: 24px 22px;
+  margin-bottom: 16px;
+  box-shadow: 0 10px 28px rgba(124, 77, 255, 0.22);
+}
+
+.hero h2 {
+  font-size: 28px;
+  color: #2a2147;
+  max-width: 80%;
+}
+
+.hero .sub {
+  color: #4a3f73;
+  margin: 0;
+}
+
+.hero::after {
+  content: "👕 👖 🧵 👗";
+  position: absolute;
+  right: 14px;
+  top: 10px;
+  font-size: 26px;
+  letter-spacing: 6px;
+  opacity: 0.55;
+  writing-mode: vertical-rl;
+}
+
+.pills {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+/* Cards */
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 16px;
+  margin-bottom: 14px;
+  box-shadow: 0 4px 16px rgba(60, 40, 140, 0.08);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.grid > .card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(60, 40, 140, 0.16);
+}
+
+.card-compact {
+  margin: 0;
+}
+
+.card-highlight {
+  border-color: var(--g);
+}
+
+/* Form Controls */
+label {
+  display: block;
+  font-size: 13px;
+  color: var(--mute);
+  margin: 10px 0 4px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+}
+
+/* Photo Upload Dropzone */
+.drop {
+  border: 2px dashed var(--pur);
+  background: var(--pur2);
+  color: var(--pur);
+  font-weight: 600;
+  border-radius: 16px;
+  padding: 22px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.drop img {
+  max-width: 100%;
+  max-height: 180px;
+  border-radius: 8px;
+}
+
+.photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--g2), var(--pur2));
+  display: grid;
+  place-items: center;
+  font-size: 56px;
+}
+
+/* Buttons */
+.btn {
+  background: linear-gradient(120deg, #0fa37f, #1e7fe0);
+  color: #fff;
+  border: 0;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(30, 127, 224, 0.3);
+  transition: filter 0.15s, transform 0.15s;
+}
+
+.btn:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.btn.alt {
+  background: transparent;
+  box-shadow: none;
+  color: var(--g);
+  border: 1.5px solid var(--g);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  box-shadow: none;
+  transform: none;
+  filter: none;
+  cursor: default;
+}
+
+.btn-full {
+  margin-top: 10px;
+  width: 100%;
+}
+
+/* Action Tags */
+.tag {
+  display: inline-block;
+  padding: 3px 11px;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.donate {
+  background: var(--g2);
+  color: var(--g);
+}
+
+.repair {
+  background: var(--blu2);
+  color: var(--blu);
+}
+
+.upcycle {
+  background: var(--amb2);
+  color: var(--amb);
+}
+
+.recycle {
+  background: var(--red2);
+  color: var(--red);
+}
+
+.swap {
+  background: var(--pur2);
+  color: var(--pur);
+}
+
+/* Filter Chips */
+.chips {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.chips button {
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  padding: 5px 12px;
+  border-radius: 99px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+}
+
+.chips button.on {
+  background: linear-gradient(120deg, #e8700a, #e0245e);
+  color: #fff;
+  border-color: transparent;
+}
+
+/* Lists & Progress Bars */
+.steps {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+
+.bar {
+  height: 12px;
+  border-radius: 6px;
+  background: var(--line);
+  overflow: hidden;
+  margin: 4px 0 10px;
+}
+
+.bar i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #0fa37f, #1e7fe0, #7c4dff);
+}
+
+/* Impact Stat Cards */
+.stat {
+  text-align: center;
+  color: #fff;
+  border: 0;
+}
+
+.stat b {
+  display: block;
+  color: #fff;
+  font-size: 34px;
+}
+
+.stat span {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.grid > .stat:nth-child(1) {
+  background: linear-gradient(135deg, #0fa37f, #17c9a0);
+}
+
+.grid > .stat:nth-child(2) {
+  background: linear-gradient(135deg, #1e7fe0, #4cc2ff);
+}
+
+.grid > .stat:nth-child(3) {
+  background: linear-gradient(135deg, #e8700a, #ffb347);
+}
+
+.grid > .stat:nth-child(4) {
+  background: linear-gradient(135deg, #7c4dff, #e0245e);
+}
