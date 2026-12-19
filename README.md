@@ -57,6 +57,6 @@ In this prototype, uploaded photos and selected areas are stored locally on your
 
 ## Team
 
-**Team Name:** SPIDEYZZ01  
+**Team Name:** SPIDEYZ 
 **Team Leader:** Harshini V  
-**Team Members:** Varshini J, Thabin, Irfan, Sugavaneshwaran
+**Team Members:** Varshini J, Thabin Irfas I, Sugavaneshwaran 
